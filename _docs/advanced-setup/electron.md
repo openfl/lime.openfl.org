@@ -26,6 +26,18 @@ To compile an Electron application, run `lime build electron`.
 
 To compile and launch an Electron application with one command, run `lime test electron`.
 
+## Opening links in the system browser
+
+A link that the application opens in a new window, with `lime.system.System.openURL()`, `window.open()` or a link with `target="_blank"`, opens in a new Electron window by default. To open web and `mailto:` links in the system's browser or mail application instead, add the `electron-external-links` define to your _project.xml_ file (Lime 8.4.0 and later):
+
+```xml
+<define name="electron-external-links" />
+```
+
+Or build with `lime test electron -Delectron-external-links`.
+
+Links with other schemes, such as `file:`, still open in a new Electron window, and a page that navigates the application's own window, as `System.openURL(url, "_self")` does, is not affected.
+
 ## Using JavaScript libraries
 
 To use an external JavaScript library with Lime, you need [Haxe externs](https://haxe.org/manual/lf-externs.html). See also [Haxe: Using external JavaScript libraries](https://haxe.org/manual/target-javascript-external-libraries.html).

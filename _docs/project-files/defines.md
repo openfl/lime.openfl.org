@@ -175,6 +175,7 @@ These defines say which of Lime's backends the current target uses, so you can w
 | `lime_disable_window_scale_change` | Keep the scale a window was created with, instead of following changes to the display scale. _Lime 8.4.0_ |
 | `lime_skip_invisible_windows` | Native: do not render windows that are hidden. _Lime 8.4.0_ |
 | `lime_enable_html5_ime` | HTML5: use a text field for text input on Android, so input methods work. By default Lime uses a password field there, to avoid IME issues. |
+| `electron-external-links` | Electron: open the web and `mailto:` links the application opens in a new window, with `System.openURL()`, `window.open()` or `target="_blank"`, in the system's browser or mail application instead of a new Electron window. Other links, and pages that navigate the application's own window, are not affected. See [Setup Electron](../../advanced-setup/electron/#opening-links-in-the-system-browser). _Lime 8.4.0_ |
 {: .table}
 
 ### Assets
