@@ -22,7 +22,9 @@ To compile and launch an HTML5 application with one command, run `lime test html
 
 Adding either the `-minify` option or the `-final` option to your build command will apply more advanced minification to the generated JavaScript. By default, [Closure Compiler](https://developers.google.com/closure/compiler) will be used to minify, but you can specify `-yui` to use [YUI Compressor](https://yui.github.io/yuicompressor/) instead.
 
-**Note:** Both minification tools require a _Java JDK_ to be installed. A variety of vendors offer free Java OpenJDK builds that work well with Lime and OpenFL. If you're not sure which one to choose, a good option is [Temurin OpenJDK from Adoptium.net](https://adoptium.net/).
+To use [Terser](https://terser.org/) instead, run `lime build html5 -minify -terser -npx`. This uses `npx` from a system Node.js installation instead of Java.
+
+**Note:** Closure Compiler and YUI Compressor require a _Java JDK_ to be installed. A variety of vendors offer free Java OpenJDK builds that work well with Lime and OpenFL. If you're not sure which one to choose, a good option is [Temurin OpenJDK from Adoptium.net](https://adoptium.net/).
 
 ### Launch Options
 
